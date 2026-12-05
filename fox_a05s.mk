@@ -10,7 +10,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common twrp stuff.
-$(call inherit-product-if-exists, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/fox/config/common.mk)
 
 # Inherit some common pbrp stuff.
 $(call inherit-product-if-exists, vendor/pb/config/common.mk)
@@ -22,7 +22,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 $(call inherit-product, device/samsung/a05s/device.mk)
 
 PRODUCT_DEVICE := a05s
-PRODUCT_NAME := twrp_a05s
+PRODUCT_NAME := fox_a05s
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A057F
 PRODUCT_MANUFACTURER := samsung
